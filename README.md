@@ -4,7 +4,15 @@
 
 ## 💻 Current Projects
 
-### 🏚️ Home Automation System - Kasper
+## 📠 ERP System - Node JS
+[Github link](https://github.com/chathu123adi/ERP_NodeJS)
+
+Features
+  * User registration and login
+  * Jwt Authentication
+  * Profile overview
+
+### 📠🏚️ Home Automation System - Kasper
 
 [Github Link](https://github.com/kasperglobal/Zhark-Mobile-iOS-v2)
 
